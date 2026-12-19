@@ -18,9 +18,13 @@ O instalador não tem assinatura digital. Para conferir o download, abra o Power
 
 ## Como usar
 
+> As imagens usam saldos e ofertas fictícios para demonstrar uma rota de 4 para 5 Divinos. Clique em qualquer captura para ampliá-la.
+
 ### 1. Escolha a liga e os preços
 
 Confira a liga no topo do painel **antes de preencher o saldo**. A troca de liga limpa os saldos e as ofertas atuais. Selecione **poe.ninja** ou **PoE2Scout** como fonte de preços e confira quando os dados foram atualizados.
+
+![Painel com a liga Standard, a fonte poe.ninja e a aba Capital e baú aberta no botão Importar prints ou editar](guia/painel.png)
 
 ### 2. Cadastre seu capital
 
@@ -31,6 +35,8 @@ Abra **Capital e baú → Importar prints ou editar**. Escolha a forma mais prá
 
 Revise os valores e clique em **Salvar capital**. O rastreador e as oportunidades usam o mesmo saldo. Itens sem cotação continuam no inventário e ficam fora do total estimado.
 
+![Editor de capital com Escolher imagens no alto, 4 Divine Orb preenchidos e Salvar capital no canto inferior direito](guia/capital.png)
+
 <details>
 <summary><strong>Como ler várias abas pela janela do jogo</strong></summary>
 
@@ -38,6 +44,8 @@ Revise os valores e clique em **Salvar capital**. O rastreador e as oportunidade
 2. Expanda **Sincronizar pela janela do PoE2** e clique em **Compartilhar janela**.
 3. Selecione somente a janela do jogo. Deixe o painel aberto e passe pelas abas do baú, mantendo cada uma inteira e visível por cerca de cinco segundos.
 4. Clique em **Parar sincronização** e revise as quantidades reconhecidas antes de aplicar.
+
+![Sincronização pela janela do PoE2 com revisão manual ativada por padrão e botão Compartilhar janela](guia/janela.png)
 
 A leitura acontece localmente e só alcança as abas visíveis. Você pode manter o baú privado. Corrija manualmente os itens esgotados e as pilhas que o leitor não reconhecer.
 
@@ -49,6 +57,10 @@ A leitura acontece localmente e só alcança as abas visíveis. Você pode mante
 2. Ajuste **Máximo de ordens** e **Ganho mínimo em div**. Marque **Terminar em Divine** se quiser receber Divinos no fim da rota.
 3. Selecione uma rota e leia o passo a passo. Compare o ganho total, o ganho por ordem e o capital necessário.
 4. No jogo, confira **Trocas disponíveis**, estoque e custo em ouro de cada etapa. As **Trocas concorrentes** mostram pedidos de outros jogadores e podem não ter comprador imediato.
+
+No exemplo, o limite de **3 ordens** e o ganho mínimo de **0,1 div** deixam uma rota de **+1 div**. O cartão amarelo mostra a sequência e o ganho médio por ordem.
+
+![Oportunidade selecionada de Divine Orb para Chaos Orb, Saga de Uhtred e de volta a Divine Orb](guia/rota.png)
 
 > **Atenção:** as médias históricas servem para encontrar ideias de troca. O preço e o estoque podem mudar antes da última ordem. Ganho estimado não é lucro garantido.
 
@@ -64,11 +76,20 @@ Em **Simulador**, cadastre cada troca no sentido em que pretende executá-la. In
 | 2 | 80 Orbes do Caos | 8 Sagas de Uhtred |
 | 3 | 8 Sagas de Uhtred | 5 Divinos |
 
+Para reproduzir a primeira linha, escolha **Divine Orb** em **Eu tenho** e **Chaos Orb** em **Eu quero**. Preencha **4** em **Entrego por lote**, **80** em **Recebo por lote** e **1** em **Lotes disponíveis**. Informe o ouro e clique em **Salvar direção**. Repita para as outras duas linhas.
+
+![Simulador com as três direções salvas, 500 de ouro por lote e alocação sugerida de 1.500 de ouro](guia/simulador.png)
+
 Se as três ordens forem concluídas nessas taxas, você termina com **5 div** depois de investir **4 div**. O ganho bruto é de **1 div**, antes do custo em ouro. Se a última troca só pagar 4 div, o ganho bruto cai a zero.
 
 ### 5. Acompanhe e registre o resultado
 
 Abra **Detalhes → Acompanhar** na rota escolhida. Faça cada ordem no jogo e registre as quantidades executadas no painel. Ao terminar, atualize o saldo em **Capital e baú** e anote o investimento e o resultado líquido no **Diário**.
+
+| 1. Inicie o acompanhamento | 2. Registre cada troca |
+| --- | --- |
+| ![Botão Acompanhar no fim dos detalhes, após a terceira ordem](guia/ordem.png) | ![Primeira ordem com Marcar criada e Registrar execução](guia/executar.png) |
+| Role até a última ordem e clique em **Acompanhar**. | Depois de criar a ordem no jogo, clique em **Marcar criada**. Use **Registrar execução** quando a troca ocorrer. |
 
 ## O que você encontra em cada aba
 
